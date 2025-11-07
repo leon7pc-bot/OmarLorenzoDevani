@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Libro Omar Lorenzo Devani – 1ra edición | Compra oficial</title>
+  <meta name="description" content="Compra el libro autobiográfico de Omar Lorenzo Devani – 1ra edición con material inédito y fotografías a color. Enviós a toda Colombia." />
+  <meta property="og:title" content="Libro Omar Lorenzo Devani – 1ra edición" />
+  <meta property="og:description" content="Material inédito, fotos a color y portada 2025. Pide por WhatsApp o paga con transferencia." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="https://placehold.co/1200x630/png?text=Libro+Omar+Lorenzo+Devani" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    :root{--brand:#C8102E;--dark:#0f172a}
+    html{scroll-behavior:smooth}
+    body{font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Cantarell,Noto Sans,sans-serif;background:#0b0f1a;color:#e5e7eb}
+    .glass{backdrop-filter: blur(10px); background: rgba(255,255,255,0.06); border:1px solid rgba(255,255,255,0.08)}
+    .shadow-soft{box-shadow:0 10px 30px rgba(0,0,0,.25)}
+    .container{max-width:1100px}
+    .tag{border:1px solid rgba(255,255,255,.15)}
+    input, select, textarea{color:#111827}
+  </style>
+</head>
+<body>
+  <!-- Barra superior -->
+  <header class="sticky top-0 z-40 bg-[#0b0f1a]/70 backdrop-blur border-b border-white/10">
+    <div class="container mx-auto px-4 py-3 flex items-center justify-between">
+      <div class="flex items-center gap-3">
+        <div class="w-9 h-9 rounded-xl bg-[var(--brand)] grid place-items-center font-extrabold">OD</div>
+        <p class="text-sm text-gray-300">Edición 1 • Material inédito • Envíos a toda Colombia</p>
+      </div>
+      <nav class="hidden sm:flex items-center gap-4 text-sm">
+        <a href="#comprar" class="hover:text-white text-gray-300">Comprar</a>
+        <a href="#detalles" class="hover:text-white text-gray-300">Detalles</a>
+        <a href="#preguntas" class="hover:text-white text-gray-300">Preguntas</a>
+      </nav>
+      <a href="#comprar" class="hidden sm:inline-flex bg-[var(--brand)] hover:bg-[#a60d25] text-white px-4 py-2 rounded-xl font-semibold shadow-soft">Pedir ahora</a>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="relative overflow-hidden">
+    <div class="absolute inset-0 bg-gradient-to-b from-[var(--dark)] via-[#0b0f1a] to-[#0b0f1a]"></div>
+    <div class="container mx-auto px-4 pt-16 pb-10 relative">
+      <div class="grid md:grid-cols-2 gap-10 items-center">
+        <div>
+          <h1 class="text-4xl md:text-5xl font-extrabold leading-tight"><span class="text-white">Libro Omar Lorenzo Devani</span> <span class="text-[var(--brand)]">— 1ra edición</span></h1>
+          <p class="mt-4 text-gray-300 text-lg">Autobiografía con <strong>material inédito</strong>, <strong>fotografías a color</strong> y <strong>portada/contraportada 2025 junto a Cañón</strong>. Relatos alucinantes y memorias del goleador histórico.</p>
+          <div class="mt-6 flex flex-wrap items-center gap-3">
+            <span class="tag px-3 py-1 rounded-full text-sm text-gray-300">Tapa blanda</span>
+            <span class="tag px-3 py-1 rounded-full text-sm text-gray-300">A todo color</span>
+            <span class="tag px-3 py-1 rounded-full text-sm text-gray-300">Edición coleccionista</span>
+          </div>
+          <div class="mt-8 flex items-center gap-4">
+            <a href="#comprar" class="bg-[var(--brand)] hover:bg-[#a60d25] px-6 py-3 rounded-xl font-semibold shadow-soft">Comprar ahora</a>
+            <a href="#detalles" class="px-6 py-3 rounded-xl font-semibold border border-white/20 hover:border-white/40">Ver detalles</a>
+          </div>
+          <p class="mt-3 text-sm text-gray-400">Precio de lanzamiento: <span class="font-semibold text-white">$50.000 COP</span> + envío.</p>
+        </div>
+        <div class="relative">
+          <div class="glass rounded-2xl p-4 shadow-soft">
+            <img src="https://placehold.co/700x950/png?text=Portada+Libro+Devani" alt="Portada del libro Omar Lorenzo Devani" class="rounded-xl w-full" />
+          </div>
+          <p class="text-xs text-gray-400 mt-2">*Reemplaza la imagen por tu portada oficial.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sección Comprar -->
+  <section id="comprar" class="container mx-auto px-4 py-16">
+    <div class="grid lg:grid-cols-3 gap-8">
+      <!-- Módulo 1: Pide por WhatsApp -->
+      <div class="glass rounded-2xl p-6 shadow-soft">
+        <h2 class="text-2xl font-bold">Pide por WhatsApp</h2>
+        <p class="text-gray-300 mt-2">Completa los datos y envía tu pedido directo a nuestro WhatsApp. Te confirmaremos el costo de envío según tu ciudad.</p>
+        <form id="waForm" class="mt-5 grid gap-3">
+          <input class="rounded-xl px-4 py-3 bg-white text-gray-900" placeholder="Tu nombre" id="name" required />
+          <input class="rounded-xl px-4 py-3 bg-white text-gray-900" placeholder="Ciudad / Departamento" id="city" required />
+          <div class="grid grid-cols-2 gap-3">
+            <input type="number" min="1" value="1" class="rounded-xl px-4 py-3 bg-white text-gray-900" placeholder="Cantidad" id="qty" required />
+            <input class="rounded-xl px-4 py-3 bg-white text-gray-900" placeholder="Correo (opcional)" id="email" />
+          </div>
+          <textarea class="rounded-xl px-4 py-3 bg-white text-gray-900" placeholder="Comentario (opcional)" id="note"></textarea>
+          <button type="submit" class="bg-[var(--brand)] hover:bg-[#a60d25] text-white px-5 py-3 rounded-xl font-semibold">Enviar a WhatsApp</button>
+          <p class="text-xs text-gray-400">Al hacer clic se abrirá WhatsApp con tu mensaje prellenado.</p>
+        </form>
+      </div>
+
+      <!-- Módulo 2: Transferencia bancaria -->
+      <div class="glass rounded-2xl p-6 shadow-soft">
+        <h3 class="text-xl font-bold">Pago por transferencia</h3>
+        <ul class="mt-3 space-y-2 text-gray-200">
+          <li><strong>Nequi:</strong> 3133484805</li>
+          <li><strong>Llave BreB:</strong> @Plata3133484805</li>
+        </ul>
+        <p class="text-gray-300 mt-3 text-sm">Monto: <strong>$50.000 COP</strong> por unidad + envío. En la referencia escribe tu <strong>nombre y ciudad</strong>.</p>
+        <button id="copyPay" class="mt-4 border border-white/20 hover:border-white/40 px-4 py-2 rounded-xl">Copiar datos de pago</button>
+        <p id="copiedMsg" class="text-xs text-emerald-400 mt-2 hidden">Datos copiados ✔</p>
+      </div>
+
+      <!-- Módulo 3: Pago con tarjeta -->
+      <div class="glass rounded-2xl p-6 shadow-soft">
+        <h3 class="text-xl font-bold">Pago con tarjeta</h3>
+        <p class="text-gray-300 mt-2">Si prefieres pagar con tarjeta crédito/débito, usa este enlace seguro:</p>
+        <a id="cardLink" href="#" class="inline-block mt-4 px-4 py-3 rounded-xl bg-white text-gray-900 font-semibold hover:opacity-90">Ir al pago con tarjeta</a>
+        <p class="text-xs text-gray-400 mt-2">*Reemplaza el enlace por tu botón de pago (Mercado Pago, Wompi, PayU, Stripe, etc.).</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Detalles -->
+  <section id="detalles" class="container mx-auto px-4 py-10">
+    <div class="grid md:grid-cols-2 gap-10 items-start">
+      <div class="glass rounded-2xl p-6">
+        <h2 class="text-2xl font-bold">¿Qué incluye esta edición?</h2>
+        <ul class="list-disc ml-5 mt-4 space-y-2 text-gray-300">
+          <li>Relatos inéditos del goleador histórico.</li>
+          <li>Fotografías a color de época y actuales.</li>
+          <li>Portada y contraportada 2025 con Devani y Cañón.</li>
+          <li>Impresión a todo color, ideal para coleccionistas.</li>
+        </ul>
+      </div>
+      <div class="glass rounded-2xl p-6">
+        <h3 class="text-xl font-bold">Especificaciones</h3>
+        <dl class="grid grid-cols-2 gap-3 mt-4 text-gray-300">
+          <dt class="text-gray-400">Formato</dt><dd>Tapa blanda</dd>
+          <dt class="text-gray-400">Idioma</dt><dd>Español</dd>
+          <dt class="text-gray-400">Impresión</dt><dd>A color</dd>
+          <dt class="text-gray-400">Año</dt><dd>2025</dd>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonios / Social proof -->
+  <section class="container mx-auto px-4 pb-10">
+    <div class="glass rounded-2xl p-6">
+      <h2 class="text-2xl font-bold">Lo que dicen los lectores</h2>
+      <div class="grid md:grid-cols-3 gap-6 mt-6">
+        <figure class="bg-white/5 rounded-xl p-4">
+          <blockquote class="text-gray-300">“Una lectura emocionante para quienes aman el fútbol bien contado.”</blockquote>
+          <figcaption class="text-sm text-gray-400 mt-2">— Lector verificado</figcaption>
+        </figure>
+        <figure class="bg-white/5 rounded-xl p-4">
+          <blockquote class="text-gray-300">“Fotos únicas y capítulos que te atrapan.”</blockquote>
+          <figcaption class="text-sm text-gray-400 mt-2">— Prensa local</figcaption>
+        </figure>
+        <figure class="bg-white/5 rounded-xl p-4">
+          <blockquote class="text-gray-300">“Ideal para coleccionistas Santafereños.”</blockquote>
+          <figcaption class="text-sm text-gray-400 mt-2">— Comunidad Cardenal</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- Preguntas frecuentes -->
+  <section id="preguntas" class="container mx-auto px-4 pb-24">
+    <div class="glass rounded-2xl p-6">
+      <h2 class="text-2xl font-bold">Preguntas frecuentes</h2>
+      <div class="mt-4 space-y-4">
+        <details class="bg-white/5 rounded-xl p-4">
+          <summary class="font-semibold">¿Cuánto cuesta y cómo calculan el envío?</summary>
+          <p class="text-gray-300 mt-2">El valor es <strong>$50.000 COP</strong> por unidad. El envío se calcula según tu ciudad y transportadora. Te confirmamos el costo por WhatsApp antes de cerrar el pedido.</p>
+        </details>
+        <details class="bg-white/5 rounded-xl p-4">
+          <summary class="font-semibold">¿Cómo confirmo mi compra?</summary>
+          <p class="text-gray-300 mt-2">Haz tu pedido por WhatsApp y te compartiremos instrucciones de pago. Si pagas por transferencia, envía el comprobante con tu dirección completa.</p>
+        </details>
+        <details class="bg-white/5 rounded-xl p-4">
+          <summary class="font-semibold">¿Hacen envíos fuera de Colombia?</summary>
+          <p class="text-gray-300 mt-2">Escríbenos por WhatsApp para cotizar envío internacional y tiempos de entrega.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="border-t border-white/10 py-10">
+    <div class="container mx-auto px-4 text-sm text-gray-400 flex flex-col md:flex-row items-center md:items-start gap-4 justify-between">
+      <p>© 2025 Edición Autobiográfica Omar Lorenzo Devani. Todos los derechos reservados.</p>
+      <div class="flex items-center gap-4">
+        <a href="#comprar" class="hover:text-white">Comprar</a>
+        <a href="#" class="hover:text-white">Política de privacidad</a>
+        <a href="#" class="hover:text-white">Términos</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Botón flotante WhatsApp -->
+  <a id="waFloat" href="https://wa.me/573133484805?text=Hola%2C%20quiero%20comprar%20el%20libro%20de%20Omar%20Lorenzo%20Devani" class="fixed bottom-5 right-5 rounded-full bg-[#25D366] text-white px-5 py-3 font-semibold shadow-soft">WhatsApp</a>
+
+  <script>
+    // Construir mensaje y abrir WhatsApp
+    const waForm = document.getElementById('waForm');
+    waForm.addEventListener('submit', (e)=>{
+      e.preventDefault();
+      const name = document.getElementById('name').value.trim();
+      const city = document.getElementById('city').value.trim();
+      const qty = document.getElementById('qty').value.trim();
+      const email = document.getElementById('email').value.trim();
+      const note = document.getElementById('note').value.trim();
+
+      const msg = `Hola, soy ${name}. Quiero comprar ${qty} libro(s) de Omar Lorenzo Devani. Ciudad: ${city}. Email: ${email || 'N/A'}. Nota: ${note || 'N/A'}. ¿Me confirmas total con envío y forma de pago?`;
+      const url = `https://wa.me/573133484805?text=${encodeURIComponent(msg)}`;
+      window.open(url, '_blank');
+    });
+
+    // Copiar datos de pago
+    document.getElementById('copyPay').addEventListener('click', async ()=>{
+      const text = `Pago por transferencia\nNequi: 3133484805\nLlave BreB: @Plata3133484805\nValor: $50.000 COP por unidad + envío\nReferencia: Nombre y Ciudad`;
+      try{ await navigator.clipboard.writeText(text); }catch(e){}
+      document.getElementById('copiedMsg').classList.remove('hidden');
+      setTimeout(()=>document.getElementById('copiedMsg').classList.add('hidden'), 2500);
+    });
+
+    // Placeholder botón tarjeta
+    document.getElementById('cardLink').addEventListener('click', (e)=>{
+      if(e.target.getAttribute('href')==='#'){
+        e.preventDefault();
+        alert('Reemplaza este botón con tu enlace real de pago con tarjeta (Mercado Pago / Wompi / PayU / Stripe).');
+      }
+    });
+  </script>
+</body>
+</html>
